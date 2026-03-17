@@ -24,6 +24,23 @@
   color: white;
 }
 
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1976d2;
+  color: white;
+  padding: 10px 20px;
+}
+
+.logoutBtn {
+  padding: 8px 15px;
+  background-color: #e53935;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
 .App-link {
   color: #61dafb;
 }
